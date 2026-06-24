@@ -1,0 +1,13 @@
+{
+  "name": "Dashboard de Contactabilidad",
+  "organization": "Mi Call Center",
+  "description": "Dashboard optimizado para alto volumen de datos.",
+  "logoUrl": "https://www.ejemplo.com/logo.png",
+  "companyUrl": "https://www.ejemplo.com",
+  "supportUrl": "https://www.ejemplo.com/support",
+  "resources": {
+    "js": ["https://url-de-tu-hosting.com/codigo.js"],
+    "css": ["https://url-de-tu-hosting.com/estilos.css"]
+  }
+}
+
