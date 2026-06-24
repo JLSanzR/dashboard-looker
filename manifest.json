@@ -1,13 +1,12 @@
 {
   "name": "Dashboard de Contactabilidad",
   "organization": "Mi Call Center",
-  "description": "Dashboard optimizado para alto volumen de datos.",
-  "logoUrl": "https://www.ejemplo.com/logo.png",
-  "companyUrl": "https://www.ejemplo.com",
-  "supportUrl": "https://www.ejemplo.com/support",
+  "description": "Dashboard de alto rendimiento para mas de 291K registros",
+  "logoUrl": "https://raw.githubusercontent.com/jlsanzr/mi-dashboard-looker/main/logo.png",
+  "companyUrl": "https://github.com",
+  "supportUrl": "https://github.com",
   "resources": {
-    "js": ["https://url-de-tu-hosting.com/codigo.js"],
-    "css": ["https://url-de-tu-hosting.com/estilos.css"]
+    "js": ["https://jlsanzr.github.io/mi-dashboard-looker/index.js"],
+    "css": ["https://jlsanzr.github.io/mi-dashboard-looker/index.css"]
   }
 }
-
