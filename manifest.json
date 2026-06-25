@@ -2,11 +2,11 @@
   "name": "Dashboard de Contactabilidad",
   "organization": "Mi Call Center",
   "description": "Dashboard de alto rendimiento para mas de 291K registros",
-  "logoUrl": "https://raw.githubusercontent.com/jlsanzr/dashboard-looker/main/logo.png",
+  "logoUrl": "https://raw.githubusercontent.com/JLSanzR/dashboard-looker/main/logo.png",
   "companyUrl": "https://github.com",
   "supportUrl": "https://github.com",
   "resources": {
-    "js": ["https://jlsanzr.github.io/dashboard-looker/index.js"],
-    "css": ["https://jlsanzr.github.io/dashboard-looker/index.css"]
+    "js": ["https://JLSanzR.github.io/dashboard-looker/index.js"],
+    "css": ["https://JLSanzR.github.io/dashboard-looker/index.css"]
   }
 }
