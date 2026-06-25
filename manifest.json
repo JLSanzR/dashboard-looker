@@ -6,7 +6,7 @@
   "companyUrl": "https://github.com",
   "supportUrl": "https://github.com",
   "resources": {
-    "js": ["https://JLSanzR.github.io/dashboard-looker/index.js"],
-    "css": ["https://JLSanzR.github.io/dashboard-looker/index.css"]
+    "js": ["https://jlsanzr.github.io/dashboard-looker/index.js"],
+    "css": ["https://jlsanzr.github.io/dashboard-looker/index.css"]
   }
 }
